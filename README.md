@@ -38,6 +38,8 @@ Look for `"terms_match": true` and `"payment_sent": false`. A mismatch stops the
 
 ## Get the data
 
+**From an MCP client**, use the [local Synthora adapter](https://github.com/aimarhergert/synthora-mcp/blob/d6c2f45c9840e1483a5a071ec612d24fb0368b17/docs/X402_BRIDGE.md). It starts in quote-only mode. Search for `historical weather`, `defi yields` or `pago seguro`. The client can forward an approved payment only when the buyer enables signed requests and uses an x402-capable wallet.
+
 Use an [x402 HTTP client](https://github.com/x402-foundation/x402/tree/main/typescript/packages/core) to approve the exact offer, repeat the same POST with the authorization and reconcile the delivery with its receipt. [Follow the purchase checks](catalog.md#purchase-checks) before enabling automatic payments.
 
 The [payment host](https://pay.hergertsynthora.com) lists discovery links. Send requests to the product URLs in the live manifest. The [August 2026 snapshot](openapi/well-known.x402.example.json) is historical and contains obsolete payment details. Never use it to select a recipient.
