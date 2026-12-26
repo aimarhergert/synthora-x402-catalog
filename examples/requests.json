@@ -1,0 +1,47 @@
+{
+  "observed": "2026-12-25",
+  "manifest": "https://api.hergertsynthora.com/.well-known/x402.json",
+  "method": "POST",
+  "contentType": "application/json",
+  "x402Version": 2,
+  "terms": {
+    "scheme": "exact",
+    "network": "eip155:8453",
+    "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "payTo": "0x6D9F318463168fF637b50E5b9a21392e97c7c167",
+    "maxTimeoutSeconds": 300,
+    "extra": {
+      "name": "USD Coin",
+      "version": "2"
+    }
+  },
+  "examples": {
+    "historical-weather": {
+      "url": "https://api.hergertsynthora.com/v1/historical-weather",
+      "amount": "30000",
+      "body": {
+        "place": "Casablanca",
+        "date": "2026-08-01"
+      }
+    },
+    "defi-yields": {
+      "url": "https://api.hergertsynthora.com/v1/defi-yields",
+      "amount": "10000",
+      "body": {}
+    },
+    "pago-seguro": {
+      "url": "https://api.hergertsynthora.com/v1/pago-seguro",
+      "amount": "9500",
+      "body": {
+        "iban_nuevo": "LT121000011101001000",
+        "iban_anterior": "ES9121000418450200051332",
+        "proveedor": {
+          "nombre": "Example Supplies SL",
+          "pais": "ES",
+          "dominio": "example.org"
+        },
+        "cabeceras_correo": "From: <billing@example-payments.invalid>\nReply-To: <accounts@example.invalid>\n"
+      }
+    }
+  }
+}
